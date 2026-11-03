@@ -1,0 +1,9 @@
+{
+  "name": "vimeo-feedback",
+  "version": "0.1.0",
+  "description": "Reads a Vimeo screen recording of a tester or reviewer and turns it into a timestamped feedback list: transcript from Vimeo's auto-captions, one frame per second, then a worklist in the tester's own words. Vimeo blocks plain fetching; this gets through.",
+  "author": { "name": "smhnkmr" },
+  "repository": "https://github.com/smhnkmr/ai-plugins",
+  "license": "MIT",
+  "keywords": ["skill", "vimeo", "video", "feedback", "qa", "testing"]
+}

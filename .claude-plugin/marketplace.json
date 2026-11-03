@@ -1,7 +1,9 @@
 {
   "name": "ai-plugins",
-  "owner": { "name": "smhnkmr" },
-  "description": "Claude Code plugins and mods by smhnkmr: model routing and other harness tooling.",
+  "owner": {
+    "name": "smhnkmr"
+  },
+  "description": "Claude Code plugins, mods and skills by smhnkmr: model routing, orchestration, and tooling such as reading tester feedback videos.",
   "plugins": [
     {
       "name": "local-router",
@@ -12,6 +14,11 @@
       "name": "orchestrator",
       "source": "./mods/orchestrator",
       "description": "Makes the main model an orchestrator: four named cheap agents to delegate to, and the facts it needs to decide what to delegate. A switch, no prompting required."
+    },
+    {
+      "name": "vimeo-feedback",
+      "source": "./plugins/vimeo-feedback",
+      "description": "A skill: turns a Vimeo screen recording of a tester or reviewer into a timestamped feedback list with transcript and frames. Gets past Vimeo's block on scripted access."
     }
   ]
 }
