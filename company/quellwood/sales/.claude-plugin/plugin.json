@@ -1,0 +1,10 @@
+{
+  "name": "quellwood-sales",
+  "version": "0.1.0",
+  "description": "Quellwood Lending (a made-up broker, sample data) sales team: follows up leads that went quiet after a rate quote, the way the best broker does. Drafts emails and CRM changes for a person to approve.",
+  "author": { "name": "smhnkmr" },
+  "homepage": "https://mkumar.dev/about",
+  "repository": "https://github.com/smhnkmr/ai-plugins",
+  "license": "MIT",
+  "keywords": ["company", "quellwood", "sales", "crm", "follow-up", "mcp"]
+}

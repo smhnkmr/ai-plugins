@@ -19,6 +19,71 @@
       "name": "vimeo-feedback",
       "source": "./plugins/vimeo-feedback",
       "description": "A skill: turns a Vimeo screen recording of a tester or reviewer into a timestamped feedback list with transcript and frames. Gets past Vimeo's block on scripted access."
+    },
+    {
+      "name": "quellwood-chief-of-staff",
+      "source": "./company/quellwood/chief-of-staff",
+      "description": "Quellwood Lending (a made-up broker, sample data) chief of staff: classifies a request, plans it, uses the team skills and the company connector, checks the drafts, and presents every action for a person's approval.",
+      "version": "0.1.0",
+      "category": "company",
+      "tags": [
+        "company",
+        "quellwood",
+        "chief-of-staff",
+        "sample-data"
+      ]
+    },
+    {
+      "name": "quellwood-sales",
+      "source": "./company/quellwood/sales",
+      "description": "Quellwood Lending (a made-up broker, sample data) sales team: follows up leads that went quiet after a rate quote, the way the best broker does. Drafts emails and CRM changes for a person to approve.",
+      "version": "0.1.0",
+      "category": "company",
+      "tags": [
+        "company",
+        "quellwood",
+        "sales",
+        "sample-data"
+      ]
+    },
+    {
+      "name": "quellwood-compliance",
+      "source": "./company/quellwood/compliance",
+      "description": "Quellwood Lending (a made-up broker, sample data) compliance team: checks customer-facing drafts against the company's credit advertising, complaints and privacy policies, and fixes the wording.",
+      "version": "0.1.0",
+      "category": "company",
+      "tags": [
+        "company",
+        "quellwood",
+        "compliance",
+        "sample-data"
+      ]
+    },
+    {
+      "name": "quellwood-call-centre",
+      "source": "./company/quellwood/call-centre",
+      "description": "Quellwood Lending (a made-up broker, sample data) call centre: establishes what was said on a recorded call before anyone answers a complaint, then drafts the reply, the CRM note and the escalation for approval.",
+      "version": "0.1.0",
+      "category": "company",
+      "tags": [
+        "company",
+        "quellwood",
+        "call-centre",
+        "sample-data"
+      ]
+    },
+    {
+      "name": "quellwood-finance-ops",
+      "source": "./company/quellwood/finance-ops",
+      "description": "Quellwood Lending (a made-up broker, sample data) finance and operations: writes the morning briefing and answers numbers questions from the company's reports, numbers unchanged.",
+      "version": "0.1.0",
+      "category": "company",
+      "tags": [
+        "company",
+        "quellwood",
+        "finance-ops",
+        "sample-data"
+      ]
     }
   ]
 }

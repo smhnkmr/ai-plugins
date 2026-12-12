@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "quellwood": {
+      "type": "http",
+      "url": "https://quellwood-mcp.vercel.app/api/mcp"
+    }
+  }
+}

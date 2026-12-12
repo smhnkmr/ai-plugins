@@ -28,6 +28,18 @@ Answer `y` to add the marketplace, then pick a scope. In the Desktop app, where 
 
 The router and the orchestrator are independent and work together: the router respects the orchestrator's pinned agent models and routes the main model's generic spawns.
 
+## Company plugins
+
+A company marketplace gives each team one plugin: the team's Skill (how its best person does the job) plus the company's connector into its systems, managed centrally and pushed to staff with managed settings. These five are for Quellwood Lending, a made-up mortgage and car-loan broker; all its data is sample data, and its connector refuses to send or change anything without a person's approval. See [company/quellwood](company/quellwood).
+
+| Name | Skill | What it does |
+| --- | --- | --- |
+| [quellwood-chief-of-staff](company/quellwood/chief-of-staff) | `chief-of-staff` | Classifies a request, plans it, uses the team skills, checks the drafts, and presents every action for approval. |
+| [quellwood-sales](company/quellwood/sales) | `lead-follow-up` | Follows up leads that went quiet after a rate quote: one short email per deal, rate with its comparison rate. |
+| [quellwood-compliance](company/quellwood/compliance) | `credit-advertising-check` | Checks customer-facing drafts against the credit advertising, complaints and privacy policies; fixes the wording. |
+| [quellwood-call-centre](company/quellwood/call-centre) | `call-review` | Establishes what was said on a call before a complaint is answered; drafts the reply, CRM note and escalation. |
+| [quellwood-finance-ops](company/quellwood/finance-ops) | `daily-reporting` | Writes the morning briefing and answers numbers questions, every number from a report. |
+
 ## Develop
 
 Load a mod from the clone for one session:

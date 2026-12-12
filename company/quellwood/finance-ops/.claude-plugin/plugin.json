@@ -1,0 +1,10 @@
+{
+  "name": "quellwood-finance-ops",
+  "version": "0.1.0",
+  "description": "Quellwood Lending (a made-up broker, sample data) finance and operations: writes the morning briefing and answers numbers questions from the company's reports, numbers unchanged.",
+  "author": { "name": "smhnkmr" },
+  "homepage": "https://mkumar.dev/about",
+  "repository": "https://github.com/smhnkmr/ai-plugins",
+  "license": "MIT",
+  "keywords": ["company", "quellwood", "finance", "operations", "reporting", "briefing", "mcp"]
+}

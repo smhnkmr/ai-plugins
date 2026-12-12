@@ -1,0 +1,10 @@
+{
+  "name": "quellwood-chief-of-staff",
+  "version": "0.1.0",
+  "description": "Quellwood Lending (a made-up broker, sample data) chief of staff: classifies a request, plans it, uses the team skills and the company connector, checks the drafts, and presents every action for a person's approval.",
+  "author": { "name": "smhnkmr" },
+  "homepage": "https://mkumar.dev/about",
+  "repository": "https://github.com/smhnkmr/ai-plugins",
+  "license": "MIT",
+  "keywords": ["company", "quellwood", "chief-of-staff", "orchestration", "approval", "mcp"]
+}

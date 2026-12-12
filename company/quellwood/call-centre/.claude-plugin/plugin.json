@@ -1,0 +1,10 @@
+{
+  "name": "quellwood-call-centre",
+  "version": "0.1.0",
+  "description": "Quellwood Lending (a made-up broker, sample data) call centre: establishes what was said on a recorded call before anyone answers a complaint, then drafts the reply, the CRM note and the escalation for approval.",
+  "author": { "name": "smhnkmr" },
+  "homepage": "https://mkumar.dev/about",
+  "repository": "https://github.com/smhnkmr/ai-plugins",
+  "license": "MIT",
+  "keywords": ["company", "quellwood", "call-centre", "complaints", "calls", "mcp"]
+}

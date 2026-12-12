@@ -1,0 +1,10 @@
+{
+  "name": "quellwood-compliance",
+  "version": "0.1.0",
+  "description": "Quellwood Lending (a made-up broker, sample data) compliance team: checks customer-facing drafts against the company's credit advertising, complaints and privacy policies, and fixes the wording.",
+  "author": { "name": "smhnkmr" },
+  "homepage": "https://mkumar.dev/about",
+  "repository": "https://github.com/smhnkmr/ai-plugins",
+  "license": "MIT",
+  "keywords": ["company", "quellwood", "compliance", "credit-advertising", "complaints", "mcp"]
+}
